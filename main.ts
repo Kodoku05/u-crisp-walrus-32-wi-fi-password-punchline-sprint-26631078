@@ -14,3 +14,4 @@ if (line.includes('\n')) {
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', line, 'utf8');
 console.log(`Wrote ${[...line].length} characters to /output/entry.txt`);
+// Revised once: the Wi-Fi punchline stands.
